@@ -1,0 +1,7 @@
+{
+  "name": "Uğur Hazırlıq Mərkəzi",
+  "description": "Uğur Hazırlıq Mərkəzi rəsmi mobil tətbiqi - Ana səhifə, müəllim və şagird heyəti, sınaq nəticələri, online sınaqlar, uğurlarımız, haqqında və əlaqə",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
